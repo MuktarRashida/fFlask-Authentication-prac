@@ -53,6 +53,13 @@ def dashboard():
     return render_template('dash.html',message=message)
 
 
+@app.route('/logut')
+def logut():
+    logout_user()
+    return redirect('/login')
+
+
+
 
 
 if __name__ == '__main__':
