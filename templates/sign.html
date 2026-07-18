@@ -1,0 +1,11 @@
+<!DOCTYPE html>
+<html><head><title><h1>sign up page</h1></title></head>
+<body><h1>please sign in below </h1><br>
+    <p>put in your email and password</p>
+    {% with messages = get_flashed_messages()%}
+    {% if messages %}
+    {% for message in messages %} <p>{{message}}</p>
+    {%endfor%} {%endif%} {%endwith%}
+    <form action="/signin" method="POST"><input type = 'email' name = 'email' placeholder = 'type in your email'>
+    <input type = 'password' name = 'password' placeholder = 'type in your password'>
+    <button type = 'submit'> sign in </button></form></body></html>
