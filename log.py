@@ -45,6 +45,14 @@ def login():
             else:
                 flash('invalid email or password')
         return render_template('log.html')
+    
+@app.route('/dashboard')
+@login_required
+def dashboard():
+    message = f'welcome {current_user.email}'
+    return render_template('dash.html',message=message)
+
+
 
 
 if __name__ == '__main__':
